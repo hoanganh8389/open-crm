@@ -3,7 +3,7 @@
 
 <!-- một hai câu: làm gì, vì sao -->
 
-## Lõi hay app? (R-CORE-10)
+## Lõi hay app?
 
 - [ ] **A — vào lõi:** đã / sẽ mở PR ở open-core: <!-- link -->
 - [ ] **B — ứng viên lõi:** viết ở `src/core-candidate/`, có dấu `@bizcity-core-candidate`
