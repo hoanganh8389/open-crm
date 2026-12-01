@@ -47,7 +47,7 @@ Design and checklist: `bizcity-twin-ai/core/channel-gateway/docs/PHASE-0.96-ZALO
 
 ## [Clone Everything](https://github.com/hoanganh8389/clone-everything)
 
-**Build business software with 90% of the work already done.**
+**Start with 90% done.**
 
 One Business Document. One App. 10 Minutes.
 
@@ -63,7 +63,7 @@ One Business Document. One App. 10 Minutes.
 
 ## [Clone Everything](https://github.com/hoanganh8389/clone-everything)
 
-**Viết phần mềm với 90% công việc đã hoàn thành.**
+**Bắt đầu với 90% đã hoàn tất.**
 
 Một tài liệu nghiệp vụ. Một ứng dụng. 10 phút.
 
